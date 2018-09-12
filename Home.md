@@ -1,1 +1,0 @@
-![TestGuru](https://yadi.sk/i/lWZI7G-HQbAxfw)
